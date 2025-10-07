@@ -1,0 +1,104 @@
+einladen|invite / load
+einnehmen|take in / occupy / collect
+einsteigen|get in / board
+eintreten|enter / come in
+einziehen|move in / collect
+empfangen|receive / welcome
+empfehlen|recommend
+entgegenkommen|accommodate / come towards
+enthalten|contain / include
+entscheiden|decide / determine
+sich entschließen|make up one's mind / decide
+sich ereignen|occur / happen
+erfahren|learn / experience
+erhalten|receive / obtain
+erkennen|recognize / realize
+erschrecken|frighten / be startled
+essen|eat
+fahren|drive / ride / travel
+fallen|fall
+fangen|catch / capture
+fassen|grasp / seize / catch
+finden|find
+fliegen|fly
+fliehen|flee / escape
+fließen|flow
+geben|give
+gefallen|please / like
+gehen|go / walk
+gehören|belong
+gelingen|succeed / manage
+gelten|apply / be valid
+genießen|enjoy
+geschehen|happen / occur
+gewinnen|win / gain
+halten|hold / keep / stop
+hängen|hang
+kaputtgehen|break down / get broken
+kennen|know / be acquainted with
+kommen|come
+können|can / be able to
+kriegen|get / receive
+lassen|let / allow / leave
+laufen|run / walk
+leidtun|be sorry / regret
+leihen|lend / borrow
+lesen|read
+mögen|like / want
+möchten|would like
+müssen|must / have to
+nachdenken|reflect / think over
+nachgeben|give in / yield
+nachgehen|follow / pursue
+nachschauen|check / look up
+nachholen|make up for / catch up
+nachmachen|imitate / copy
+nachzählen|recount / count again
+nachlassen|abate / loosen / ease
+nachreichen|submit later / furnish later
+nachvollziehen|comprehend / understand thoroughly
+nennen|name / call
+niederschlagen|knock down / suppress
+nehmen|take
+Platz nehmen|take a seat / sit down
+raten|guess / advise
+recht haben|be right
+rücksicht nehmen|show consideration / take into account
+rufen|call / shout
+runterfahren|turn down / drive down / shut down (computer)
+schlafen|sleep
+schlagen|beat / hit
+schließen|close / shut
+schlüpfen|slip / creep in
+schmecken|taste / savor
+schneiden|cut
+schreiben|write
+schwimmen|swim
+sehen|see / view
+sein|be
+sitzen|sit
+sitzen bleiben|remain seated / stay behind
+spazieren gehen|go for a walk / stroll
+sprechen|speak / talk
+springen|jump / leap
+stattfinden|take place / occur
+stehen|stand / be standing
+stehenbleiben|stop / remain standing
+stehenlassen|leave standing / leave as is
+steigen|climb / rise
+tragen|carry / wear
+treffen|meet / hit / strike
+treiben|drive / push / float / drift
+trinken|drink
+tun|do / perform
+übernehmen|take over / assume
+verlassen|leave / abandon
+verlieren|lose
+verlaufen|elapse / run (course)
+verlegen|misplace / embarrass / postpone
+verleihen|lend / loan
+verschwinden|disappear
+versprechen|promise
+verstehen|understand
+wissen|know
+wollen|want / intend

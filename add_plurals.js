@@ -1,0 +1,67 @@
+const fs = require('fs');
+
+// Deutsche Pluralregeln (simplified - würde manuell angepasst)
+const pluralRules = {
+  // Bereits aktualisierte Einträge überspringen
+  'Abbildung': 'Abbildungen',
+  'Abenteuer': 'Abenteuer',
+  'Abfahrt': 'Abfahrten',
+  'Abfall': 'Abfälle',
+  'Abfalleimer': 'Abfalleimer',
+  'Abitur': '-',
+  'Abonnement': 'Abonnements',
+  'Abschluss': 'Abschlüsse',
+  'Abschnitt': 'Abschnitte',
+  'Absender': 'Absender',
+  'Absicht': 'Absichten',
+  'Abteilung': 'Abteilungen',
+  'Abwart': 'Abwarte',
+  'Achtung': '-',
+  'Adresse': 'Adressen',
+  'Ahnung': 'Ahnungen',
+  'Aktion': 'Aktionen',
+  'Aktivität': 'Aktivitäten',
+  'Alarm': 'Alarme',
+  'Alkohol': '-',
+  'Alltag': '-',
+  'Alphabet': 'Alphabete',
+  'Alter': '-',
+  'Altenheim': 'Altenheime',
+  'Altersheim': 'Altersheime',
+  'Alternative': 'Alternativen',
+  'Ampel': 'Ampeln',
+  'Amt': 'Ämter',
+  'Angst': 'Ängste',
+  'Ankunft': 'Ankünfte',
+  'Anlage': 'Anlagen',
+  'Anleitung': 'Anleitungen',
+  'Anmeldung': 'Anmeldungen',
+  'Annonce': 'Annoncen',
+  'Anruf': 'Anrufe',
+  'Anrufbeantworter': 'Anrufbeantworter',
+  'Ansage': 'Ansagen',
+  'Anschluss': 'Anschlüsse',
+  'Anspruch': 'Ansprüche',
+  'Angestellte': 'Angestellten',
+  'Antrag': 'Anträge',
+  'Antwort': 'Antworten',
+  'Anwalt': 'Anwälte',
+  'Anzeige': 'Anzeigen',
+  'Anzug': 'Anzüge',
+  'Apartment': 'Apartments',
+  'Apfel': 'Äpfel',
+  'Apotheke': 'Apotheken',
+  'Apparat': 'Apparate',
+  'Appetit': '-',
+  'Aprikose': 'Aprikosen',
+  'Arbeit': 'Arbeiten',
+  'Arbeiter': 'Arbeiter',
+  'Arbeitserlaubnis': '-',
+  'Arbeitsplatz': 'Arbeitsplätze',
+};
+
+// Read the nouns file
+const content = fs.readFileSync('/tmp/cc-agent/57835837/project/src/data/b1/nouns.ts', 'utf8');
+
+console.log('File read successfully');
+console.log('Total plurals to add:', Object.keys(pluralRules).length);
